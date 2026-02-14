@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FC Porto - Plantel 2025/2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <span class="dragon">🐉</span>
+                <h1>FC Porto</h1>
+                <p>Plantel 2025/2026</p>
+            </div>
+            <nav>
+                <a href="#plantel" class="nav-link">Plantel</a>
+                <a href="#jogos" class="nav-link">Jogos</a>
+                <a href="#info" class="nav-link">Info</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Futebol Clube do Porto</h2>
+                <p class="estadio">🏟️ Estádio do Dragão</p>
+                <p class="fundacao">Fundado em 28 de setembro de 1893</p>
+            </div>
+        </section>
+
+        <section id="plantel" class="plantel-section">
+            <div class="container">
+                <h3>👥 Plantel Principal</h3>
+                
+                <div class="filtros">
+                    <button class="filtro-btn active" data-posicao="todos">Todos</button>
+                    <button class="filtro-btn" data-posicao="guarda-redes">Guarda-Redes</button>
+                    <button class="filtro-btn" data-posicao="defesas">Defesas</button>
+                    <button class="filtro-btn" data-posicao="medios">Médios</button>
+                    <button class="filtro-btn" data-posicao="avancados">Avançados</button>
+                </div>
+
+                <div class="jogadores-grid" id="jogadores-grid">
+                    <!-- Jogadores serão inseridos via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section id="jogos" class="jogos-section">
+            <div class="container">
+                <h3>⚽ Competições 2025/2026</h3>
+                <div class="competicoes">
+                    <div class="competicao-card">
+                        <span class="competicao-icon">🏆</span>
+                        <h4>Primeira Liga</h4>
+                        <p>Campeonato Português</p>
+                    </div>
+                    <div class="competicao-card">
+                        <span class="competicao-icon">🏅</span>
+                        <h4>Taça de Portugal</h4>
+                        <p>Taça Nacional</p>
+                    </div>
+                    <div class="competicao-card">
+                        <span class="competicao-icon">🥈</span>
+                        <h4>Taça da Liga</h4>
+                        <p>League Cup</p>
+                    </div>
+                    <div class="competicao-card">
+                        <span class="competicao-icon">🇪🇺</span>
+                        <h4>Liga Europa</h4>
+                        <p>UEFA Europa League</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="info" class="info-section">
+            <div class="container">
+                <h3>📊 Informação do Clube</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>👤 Presidente</h4>
+                        <p>André Villas-Boas</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🎯 Treinador</h4>
+                        <p>Francesco Farioli</p>
+                        <small>(desde 2025)</small>
+                    </div>
+                    <div class="info-card">
+                        <h4>🏟️ Estádio</h4>
+                        <p>Estádio do Dragão</p>
+                        <small>50.033 lugares</small>
+                    </div>
+                    <div class="info-card">
+                        <h4>👕 Equipamento</h4>
+                        <p>New Balance</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🎭 Alcunhas</h4>
+                        <p>Dragões, Azuis e Brancos</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🏆 Títulos</h4>
+                        <p>30 Primeiras Ligas</p>
+                        <small>+86 troféus oficiais</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>🐉 FC Porto - Dragões desde 1893</p>
+            <p class="creditos">Criado por Kevin | 14 de fevereiro de 2026</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
